@@ -61,7 +61,7 @@ The sector is **moderately concentrated** at the enterprise tier (Zscaler, Cloud
 
 ## 💻 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Description | License |
+| Project | ⭐ GitHub_Stars | Description | License |
 |---------|--------|-------------|---------|
 | **[Headscale](https://github.com/juanfont/headscale)** | [![Stars](https://img.shields.io/github/stars/juanfont/headscale?style=social&color=white)](https://github.com/juanfont/headscale/stargazers) | Self-hosted Tailscale control server; WireGuard mesh with ACLs | BSD-3-Clause |
 | **[Wiretrustee / NetBird](https://github.com/netbirdio/netbird)** | [![Stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white)](https://github.com/netbirdio/netbird/stargazers) | Open-source ZTNA on WireGuard; SSO, MFA, device posture, audit logs | BSD-3-Clause (client), AGPLv3 (server) |
@@ -74,7 +74,7 @@ The sector is **moderately concentrated** at the enterprise tier (Zscaler, Cloud
 | **[Pomerium](https://github.com/pomerium/pomerium)** | [![Stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers) | Identity-aware reverse proxy for HTTP apps; OIDC/SAML auth | Apache-2.0 |
 | **[Nekoray](https://github.com/MatsuriDayo/nekoray)** | [![Stars](https://img.shields.io/github/stars/MatsuriDayo/nekoray?style=social&color=white)](https://github.com/MatsuriDayo/nekoray/stargazers) | Cross-platform GUI client for proxy/VPN protocols | GPL-3.0 |
 
-> **Sorted by GitHub stars (descending)**. Star badges link to each repo's stargazers page. Click to see community adoption.
+> **Sorted by GitHub_Stars (descending)**. Stars_Badges link to each repo's stargazers page. Click to see community adoption.
 
 ---
 
